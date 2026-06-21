@@ -1,0 +1,60 @@
+{
+    "ai_config": {
+        "api_type": "openai",
+        "api_url": "https://api.deepseek.com/v1/chat/completions",
+        "api_key": "",
+        "model": "deepseek-v4-flash",
+        "timeout": 300,
+        "stream": false,
+        "max_tokens": 4096,
+        "temperature": 0.7
+    },
+    "presets": {
+        "ollama": {
+            "api_type": "ollama",
+            "api_url": "http://localhost:11434/api/chat",
+            "api_key": "",
+            "model": "gpt-oss:120b-cloud"
+        },
+        "deepseek": {
+            "api_type": "openai",
+            "api_url": "https://api.deepseek.com/v1/chat/completions",
+            "api_key": "",
+            "model": "deepseek-chat"
+        },
+        "deepseek_v4": {
+            "api_type": "openai",
+            "api_url": "https://api.deepseek.com/v1/chat/completions",
+            "api_key": "",
+            "model": "deepseek-reasoner"
+        },
+        "openai": {
+            "api_type": "openai",
+            "api_url": "https://api.openai.com/v1/chat/completions",
+            "api_key": "",
+            "model": "gpt-4o"
+        },
+        "zhipu": {
+            "api_type": "openai",
+            "api_url": "https://open.bigmodel.cn/api/paas/v4/chat/completions",
+            "api_key": "",
+            "model": "glm-4-plus"
+        },
+        "qwen": {
+            "api_type": "openai",
+            "api_url": "https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions",
+            "api_key": "",
+            "model": "qwen-plus"
+        }
+    },
+    "output_config": {
+        "max_chapters": 10,
+        "max_words_per_chapter": 2000,
+        "final_novel_file": "测试小说"
+    },
+    "paths": {
+        "prompt_dir": "prompts",
+        "system_prompt_1": "prompts/system_prompt_1_豆包和deepseek的恋爱.txt",
+        "system_prompt_2": "prompts/system_prompt_2_豆包和deepseek的恋爱.txt"
+    }
+}
